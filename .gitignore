@@ -1,0 +1,16 @@
+# Datos de tu proyecto de Supabase
+supabase.cfg
+# Godot
+.godot/
+game/android/
+# Compilación y datos de cada equipo
+build/
+.gradle/
+android-plugin/libs/
+local.properties
+dist/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
