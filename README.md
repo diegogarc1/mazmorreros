@@ -6,7 +6,7 @@ Un RPG que solo avanza si te mueves: entrena, camina y baja a mazmorras con tu e
 
 ## Cómo se juega
 
-1. **Muévete.** Cumple tu meta de pasos o pasa 30 minutos en el gimnasio. La meta es personal, entre 3,000 y 10,000 pasos, según lo que caminas normalmente.
+1. **Muévete.** Camina al menos el 70% de tu meta de pasos o pasa 30 minutos en el gimnasio: eso es un día activo. La meta es personal, entre 3,000 y 10,000 pasos, según lo que caminas normalmente.
 2. **Ataca.** Cada día activo da un ataque para la mazmorra de la semana, hasta cinco. Quedan dos días para descansar sin castigo.
 3. **Avancen juntos.** De lunes a domingo, todo el equipo golpea a los mismos tres enemigos. Nadie gana por caminar el doble: cuenta la constancia.
 
